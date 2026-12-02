@@ -27,3 +27,7 @@ My main tools are **Python, Excel, data analysis, and financial modelling**.
 ## Connect
 
 [Website & CV](https://mohabgabber.com/) · [LinkedIn](https://www.linkedin.com/in/mohabgabber/) · [Writing](https://mohabgabber1.substack.com/)
+
+## License
+
+Original project material is licensed under the [GNU General Public License, version 3 only](LICENSE) (GPL-3.0-only). See the [copyright notice and scope](COPYRIGHT.md).

@@ -44,3 +44,7 @@ Do not foreground SEO, marketing services, exit readiness, investor readiness, o
 Inspect the worktree and remote state first. Preserve unrelated changes and existing history. Use normal commits and non-force pushes, only with publishing authority. Verify Markdown structure, links, whitespace, the 160-character bio limit, the remote commit, and the rendered profile in Chrome. Preserve the user's avatar, pronouns, location/privacy choices, historical repositories, and pins unless changes to them are specifically requested.
 
 Last positioning update: 5 October 2026.
+
+## Licensing
+
+Original project material is licensed under GPL-3.0-only. Keep the GNU license text verbatim and retain the copyright and scope notice in COPYRIGHT.md. This notice covers original Markdown content in this repository.
