@@ -25,7 +25,7 @@ These fields are managed separately from the README. Changing this document does
 
 ## Voice and boundaries
 
-Write in natural first-person English, using short paragraphs and concrete descriptions. Use British spelling consistently with the website. Keep the README scannable with a trading-led introduction, a short engineering section, a chess invitation, and direct links. No em dashes, keyword walls, novelty badges, activity widgets, or repetitive slogans.
+Write in natural first-person English, using short paragraphs and concrete descriptions. Use British spelling consistently with the website. Give the trading process, the degrees and business analysis, and software engineering enough space to explain how Mohab works. Include useful examples from his public projects, such as AudioArca. Keep the chess invitation and direct links. No em dashes, keyword walls, novelty badges, activity widgets, or repetitive slogans.
 
 Do not foreground SEO, marketing services, exit readiness, or investor readiness. Do not invent clients, returns, assets under management, licences, employment history, finished qualifications, or a production trading track record. Never present a backtest as live performance. Do not copy private planning notes or unrelated workspace prompts into this public repository.
 
@@ -35,6 +35,7 @@ Do not foreground SEO, marketing services, exit readiness, or investor readiness
 - LinkedIn: https://www.linkedin.com/in/mohabgabber/
 - Substack: https://mohabgabber1.substack.com/
 - Chess.com: https://www.chess.com/member/mohabgabber
+- AudioArca: https://github.com/mohabgabber/audioarca
 
 ## Editing and verification
 
