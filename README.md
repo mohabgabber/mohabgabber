@@ -1,32 +1,18 @@
-# Mohab Gabber
+# Hi, I'm Mohab Gabber
 
-**Business strategy & analysis · Financial analysis · Quantitative trading**
+My focus is **quantitative trading**. I turn market ideas into rules I can backtest in Python, then see how they hold up on unseen data and after trading costs. Before I trade a strategy, I want to know how much risk I'm taking and what would make me stop trading it.
 
-I work on business strategy, financial analysis, and systematic trading. I use research, data, and financial models to understand businesses and markets and support decisions.
+I'm pursuing a **Master of Science in Financial Engineering (MScFE)** at WorldQuant University and a **Master of Business Administration (MBA)**. I also work on company valuation and cash flow analysis, and help businesses think through pricing and operations.
 
-## Business strategy & analysis
+## What I build
 
-I analyse business models, pricing, margins, and operations. My work involves understanding how a business earns money, identifying problems, and turning findings into practical recommendations.
+I build full-stack web applications, from the front end people use to the APIs and databases behind it. I started out in cybersecurity, and that experience still shapes how I build software. I pay close attention to who can access what, how data is handled, and what happens when a system fails.
 
-## Financial analysis
+## Chess
 
-I work on company analysis, valuation, cash flow, unit economics, and capital allocation. I use financial models to compare scenarios, test assumptions, and understand the risks behind a decision.
+I play chess. If you're up for a game, send me a challenge on [Chess.com](https://www.chess.com/member/mohabgabber).
 
-## Quantitative trading
-
-I research and trade systematic strategies using data, Python, and defined risk limits. My work includes turning market ideas into testable rules, backtesting, assessing transaction costs, and reviewing performance and risk.
-
-## A little about me
-
-I started in security engineering. It taught me to question assumptions, investigate how systems fail, and pay attention to downside. Those habits still shape how I approach businesses and markets.
-
-I'm also studying financial engineering through WorldQuant University's MScFE.
-
-My main tools are **Python, Excel, data analysis, and financial modelling**.
-
-## Connect
-
-[Website & CV](https://mohabgabber.com/) · [LinkedIn](https://www.linkedin.com/in/mohabgabber/) · [Writing](https://mohabgabber1.substack.com/)
+[Website & CV](https://mohabgabber.com/) · [LinkedIn](https://www.linkedin.com/in/mohabgabber/) · [Substack](https://mohabgabber1.substack.com/)
 
 ## License
 
